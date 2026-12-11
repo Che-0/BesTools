@@ -2,7 +2,7 @@
 
 Colección web minimalista de herramientas útiles organizadas por tópico, diseñada para tener acceso rápido a recursos clave sin perder tiempo buscando enlaces.
 
-🌐 **Demo en vivo:** [che-0.github.io/BesTools](https://che-0.github.io/BesTools/) *(si tienes GitHub Pages activo)*
+🌐 **Demo en vivo:** [che-0.github.io/BesTools](https://che-0.github.io/BesTools/) 
 
 ---
 
